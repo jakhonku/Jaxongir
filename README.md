@@ -1,7 +1,23 @@
-# Project Status
+# Mening Vebsaytim
 
 ## English
-The repository is currently empty. Please provide instructions on what project to work on or specific tasks to perform.
+This is a simple website created upon request.
+
+### How to Run
+1. Ensure you have Python installed.
+2. Run the following command in the terminal:
+   ```bash
+   python3 server.py
+   ```
+3. Open your browser and go to `http://localhost:8000`.
 
 ## Uzbek
-Hozircha repository bo'sh. Iltimos, qaysi loyiha ustida ishlash kerakligi yoki bajarilishi kerak bo'lgan vazifalar haqida ma'lumot bering.
+Bu so'rovga binoan yaratilgan oddiy veb-sayt.
+
+### Qanday ishga tushiriladi
+1. Python o'rnatilganligiga ishonch hosil qiling.
+2. Terminalda quyidagi buyruqni bajaring:
+   ```bash
+   python3 server.py
+   ```
+3. Brauzeringizni oching va `http://localhost:8000` manziliga o'ting.
