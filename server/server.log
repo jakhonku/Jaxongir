@@ -1,0 +1,13 @@
+Server is running on port 5000
+RangeNotSatisfiableError: Range Not Satisfiable
+    at createHttpError (/app/server/node_modules/send/index.js:866:7)
+    at SendStream.error (/app/server/node_modules/send/index.js:168:31)
+    at SendStream.send (/app/server/node_modules/send/index.js:554:19)
+    at onstat (/app/server/node_modules/send/index.js:615:10)
+    at FSReqCallback.oncomplete (node:fs:197:5)
+RangeNotSatisfiableError: Range Not Satisfiable
+    at createHttpError (/app/server/node_modules/send/index.js:866:7)
+    at SendStream.error (/app/server/node_modules/send/index.js:168:31)
+    at SendStream.send (/app/server/node_modules/send/index.js:554:19)
+    at onstat (/app/server/node_modules/send/index.js:615:10)
+    at FSReqCallback.oncomplete (node:fs:197:5)

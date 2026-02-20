@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+**/node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Misc
+.env
+.DS_Store
+.vscode/
